@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riverton State Football — Coach's Assistant</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main>
+    <h1>Riverton State Coach's Assistant</h1>
+    <p class="subtitle">Ask the football office anything about opponents, our roster, or the 2027 recruiting class.</p>
+
+    <form id="ask-form">
+      <label for="collection">Topic</label>
+      <select id="collection" name="collection" required>
+        <option value="opponents_2026">Opponent scouting (2026)</option>
+        <option value="roster_2026">Roster &amp; player development (2026)</option>
+        <option value="scouting_2027">Recruiting prospects (2027)</option>
+      </select>
+
+      <label for="question">Question</label>
+      <textarea id="question" name="question" rows="3" placeholder="e.g., Who is our backup quarterback?" required></textarea>
+
+      <button type="submit" id="submit-btn">Ask</button>
+    </form>
+
+    <section id="answer-section" hidden>
+      <h2>Answer</h2>
+      <div id="answer"></div>
+    </section>
+
+    <section id="error-section" hidden>
+      <p id="error" class="error"></p>
+    </section>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
